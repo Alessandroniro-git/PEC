@@ -1,0 +1,384 @@
+/*
+
+PX
+cm
+
+% La percentuale dipende dalla dimensione del contenitore.
+es. 1000px --> 50% = 500px
+
+vw es el 100% del ancho de la ventana. (viewport width)
+vh questo è per l'altezza (viewportheavy)
+*/
+
+/* =========================================================
+   NEURON — HOME
+   0. Variabili   1. Base   2. Layout   3. Bottoni
+   4. Header/Hero   5. Split/Caratteristiche   6. Card
+   7. Prezzi   8. Contatto   9. Footer   10. Responsive
+   ========================================================= */
+
+
+
+/*-------  GENERALI ------*/
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* ---------- 0. VARIABILI (dal Figma) ---------- */
+:root {
+
+  /****** COLORES ******/
+  --color-dark: #1F1F1F;
+  --color-light: #F3F3F3;
+  --color-brand: #4391F0;
+  --color-error: #E5484D;
+
+  /***SIZES****/
+  --max-width: 964px;
+  --radius: 4px;
+  --space: 16px;
+
+  --serif: "Hedvig Letters Serif", Georgia, serif;
+  --sans: "Instrument Sans", Arial, sans-serif;
+
+}  
+
+/* ---------- 1. RESET E BASE ---------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.2;
+  color: var(--text);
+  background: var(--white);
+}
+
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1; }
+h1 { font-size: 64px; }
+h2 { font-size: 32px; }
+h3 { font-size: 24px; }
+h4 { font-size: 19px; font-weight: 500; line-height: 1.2; }
+
+/* ---------- 2. LAYOUT COMUNE ---------- */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space);
+}
+
+.section        { padding: 64px 0; }
+.section--small { padding: 32px 0; }
+
+.intro { margin: var(--space) 0 calc(var(--space) * 2); }
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space);
+  margin-bottom: calc(var(--space) * 2);
+}
+
+.signature {
+  margin-top: calc(var(--space) * 2);
+  font-size: 19px;
+}
+
+/* ---------- 3. BOTTONI ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 999px;
+  background: var(--text);
+  color: var(--white);
+  font: 500 15px var(--sans);
+  cursor: pointer;
+  transition: opacity .2s;
+}
+.btn:hover { opacity: .85; }
+
+.btn--light   { background: var(--light); color: var(--text); }
+.btn--primary { background: var(--primary); color: var(--white); }
+.btn--full    { width: 100%; }
+.btn--icon    { width: 70px; padding: 0; font-size: 20px; margin-top: var(--space); }
+
+/*---------- POPUP -------*/
+
+
+#popup-menu {
+  position: fixed;
+  height: 100;
+  width: 100;
+  background-color: var(--color-light);
+  top: 0;
+  left: 0;
+  display: none;
+  align-items: center;
+  padding: var(--size-lg);
+  z-index: 10;
+
+  &:target {
+    display: flex;
+  }
+
+}
+
+.popup-menu__nav {
+  display: flex;
+  flex-direction: column;
+  gap:var(--size-md);
+
+.close-popup {
+
+}
+
+}
+
+
+/* ---------- 4. HEADER E HERO ---------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 82px;
+  padding: 0 32px;
+}
+
+.logo { font-size: 24px; font-weight: 600; letter-spacing: -0.5px; }
+
+.menu { display: flex; gap: 24px; }
+.menu a { opacity: .7; }
+.menu a.active, .menu a:hover { opacity: 1; font-weight: 500; }
+
+.hero {
+  display: flex;
+  align-items: center;
+  min-height: 800px;
+  margin: 0 var(--space);
+  border-radius: var(--radius);
+  color: var(--white);
+  background: var(--text) url("img/hero.jpg") center / cover no-repeat;
+}
+.hero .container { width: 100%; }
+.hero p { margin: var(--space) 0 calc(var(--space) * 1.5); font-size: 19px; }
+
+/* ---------- 5. SPLIT E CARATTERISTICHE ---------- */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.split img {
+  width: 100%;
+  height: 519px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background: var(--placeholder);
+}
+
+.split--reverse img { order: 2; }
+
+.split__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.subtitle { margin-top: var(--space); }
+
+.features { display: grid; grid-template-columns: repeat(4, 1fr); }
+.feature { padding: 0 var(--space); }
+.feature h4 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: var(--space);
+}
+.feature img { width: 24px; height: 24px; }
+
+/* ---------- 6. CARD ---------- */
+.cards--2, .cards--3 { display: grid; gap: var(--space); }
+.cards--2 { grid-template-columns: repeat(2, 1fr); }
+.cards--3 { grid-template-columns: repeat(3, 1fr); }
+
+.card { display: flex; flex-direction: column; gap: var(--space); }
+
+.card img {
+  width: 100%;
+  height: 178px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background: var(--placeholder);
+}
+.cards--3 .card img { height: 242px; }
+
+.read-more { font-weight: 500; }
+.read-more:hover { text-decoration: underline; }
+
+/* ---------- 7. PREZZI ---------- */
+.plan {
+  padding: 32px;
+  border-radius: var(--radius);
+  background: var(--light);
+  text-align: center;
+}
+
+.plan--featured { background: var(--text); color: var(--white); }
+
+.price { margin: var(--space) 0; font: 64px/86px var(--serif); }
+
+.checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 48px;
+  text-align: left;
+}
+
+.checklist li { display: flex; align-items: center; gap: 20px; }
+
+.checklist li::before {
+  content: "✓";
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  font-size: 11px;
+  opacity: .6;
+}
+
+.checklist li.no::before { content: "✕"; color: var(--red); opacity: 1; }
+
+/* ---------- 8. CONTATTO E FORM ---------- */
+.contact {
+  display: grid;
+  grid-template-columns: 533fr 367fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.contact > img {
+  width: 100%;
+  height: 519px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background: var(--placeholder);
+}
+
+.form { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space); }
+.form .full, .form__head { grid-column: 1 / -1; }
+.form__head { margin-bottom: var(--space); }
+.form__head p { margin-top: var(--space); }
+
+.form input[type="text"],
+.form input[type="email"],
+.form select {
+  width: 100%;
+  height: 50px;
+  padding: 0 20px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background-color: var(--light);
+  color: var(--text);
+  font: 15px var(--sans);
+}
+
+.form input:focus, .form select:focus { outline: none; border-color: var(--primary); }
+
+.form select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%231F1F1F' stroke-width='1.5'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 20px center;
+  cursor: pointer;
+}
+
+.checkbox { display: flex; align-items: center; gap: var(--space); cursor: pointer; }
+.checkbox input { width: 16px; height: 16px; accent-color: var(--text); }
+
+.form .btn--primary { height: 50px; }
+
+/* ---------- 9. FOOTER ---------- */
+.footer {
+  margin: 0 var(--space) var(--space);
+  padding: 48px 32px 32px;
+  border-radius: var(--radius);
+  background: var(--text);
+  color: var(--white);
+}
+
+.footer .logo { font-size: 32px; }
+
+.footer__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 64px;
+}
+
+.social, .legal { display: flex; gap: 24px; }
+.social img { width: 20px; height: 20px; filter: invert(1); }
+.legal a { font-size: 13px; }
+.legal a:hover { text-decoration: underline; }
+
+/* ---------- 10. RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  h1 { font-size: 44px; }
+  .hero { min-height: 560px; }
+  .menu { gap: 14px; font-size: 14px; }
+
+  .split, .contact, .cards--2, .cards--3 {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .split--reverse img { order: 0; }
+  .split img, .contact > img { height: 320px; }
+
+  .features { grid-template-columns: 1fr 1fr; row-gap: 32px; }
+}
+
+@media (max-width: 600px) {
+  .header { flex-direction: column; height: auto; gap: 12px; padding: 16px; }
+  .menu { flex-wrap: wrap; justify-content: center; }
+  .features { grid-template-columns: 1fr; }
+  .section-head { flex-direction: column; align-items: flex-start; }
+}
+
+/* RESULTS */
+
+.posts__section {
+  width: 1440;
+  height: 698;
+  padding: 64px 16px;
+  gap: 10px;
+  angle: 0 deg;
+  opacity: 1;
+  display: flex;
+  flex-direction:row;
+}
+
+.posts
+

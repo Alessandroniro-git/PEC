@@ -1,0 +1,198 @@
+
+
+/* B */
+.b {
+    padding: 48px 16px;
+}
+
+.b__block {
+    display: flex;
+    gap: 16px;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 16px;
+    background-color: rgba(160, 160, 160, 0.05);
+    border-style: solid;
+    border-color: rgb(160, 160, 160);
+    border-width: 3px 1px;
+}
+
+.b__card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+    background-color: rgba(160, 160, 160, 0.05);
+    border-style: solid;
+    border-color: rgb(160, 160, 160);
+    border-width: 1px 3px;
+}
+
+.b__card img {
+    width: 100%;
+    aspect-ratio: 253 / 176;
+    object-fit: cover;
+    display: block;
+}
+
+.b__card h2 {
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.b__card p {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* C */
+.c {
+    padding: 48px 16px;
+    background-color: #fbfbfb;
+}
+
+.c__block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.c__cards {
+    display: flex;
+    gap: 16px;
+    width: 100%;
+}
+
+.c__card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+    border-style: solid;
+    border-color: rgb(160, 160, 160);
+    border-width: 1px 3px;
+}
+
+.c__card img {
+    width: 100%;
+    aspect-ratio: 253 / 178;
+    object-fit: cover;
+    display: block;
+}
+
+.c__card h3 {
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.c__card p {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.c__btn {
+    padding: 12px 24px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 24px;
+    text-decoration: none;
+}
+
+/* E */
+.e {
+    padding: 48px 16px;
+    background-color: #fbfbfb;
+}
+
+.e__block {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.e__image img {
+    width: 100%;
+    aspect-ratio: 16 / 6;        /* verifica W e H in Figma */
+    object-fit: cover;
+    display: block;
+}
+
+.e__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;     /* il pulsante non si allarga */
+    gap: 16px;
+    padding: 16px;
+}
+
+.e__text {
+    display: flex;               /* i due paragrafi affiancati */
+    gap: 16px;
+}
+
+.e__text p {
+    flex: 1;                     /* si dividono lo spazio a metà */
+}
+
+.e__btn {
+    padding: 12px 24px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 24px;
+    text-decoration: none;
+}
+
+/* E */
+/* H */
+
+.h {
+
+}
+.h__block {
+
+}
+.h__content{
+
+}
+.h__left{
+
+}
+.h__left-text{
+
+}
+.h__right{
+
+}
+.h__card{
+
+}
+.h__card-content{
+
+}
+.ri-arrow-right-up-line {
+
+}
+.h__card {
+
+}
+.h__card-content {
+
+}
+.ri-arrow-right-up-line {
+
+}
+.h__btn {
+
+}
+.h__foot {
+    
+}

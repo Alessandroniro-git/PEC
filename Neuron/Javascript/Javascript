@@ -1,0 +1,38 @@
+const news =  [
+{mage: '', title: 'The Ultimate Guide to Digital Transformation for Small', desctiption:"Embracing digital transformation is essential for small businesses seeking growth and resilience..."}
+{mage: '', title: 'Why Cloud Solutions Are the Backbone of Modern Enterprises', desctiption:"}
+{mage: '', title: "Why Cloud Solutions Are the Backbone of Modern Enterprises
+', desctiption:"}
+{mage: '', title: "Automate to Innovate: How Workflow Automation Boosts...
+', desctiption:''}
+{mage: '', title: 'Data-Driven Decisions: Leveraging Analytics in Your Company', desctiption:''}
+{mage: '', title: 'Cybersecurity Essentials Every Business Should Know
+', desctiption:''}
+{mage: '', title: 'Remote Work Revolution: Tools and Tips for Seamless...
+''}
+{mage: '', title: 'Cybersecurity Essentials Every Business Should Know
+', desctiption:''}
+{mage: '', title: 'Cybersecurity Essentials Every Business Should Know
+', desctiption:''}
+
+]
+
+news.forEach((element)==> {
+    console.log(new);
+    })
+
+ titles = document.querySelectorAll("All")
+
+titles.forEach (title) => {
+    title.style.color = 'red'
+} 
+
+news.forEachs((element)=> {
+    let postCard = document.createElement('li')
+    postCard.classList.add('posts__card')
+    postCard.innerHTML = '<picture>'
+
+    postsContent.appendChils(postCard)
+
+}
+)
