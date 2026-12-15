@@ -1,121 +1,119 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sito commerciale - Portfolio </title>
-
-    <link rel="stylesheet" href="CSS/Indealux.css">
-
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>"Nexo"_PEC-04</title>
 </head>
+
 <body>
-
-    <h1>Logo</h1>
-    <h2>Proyectos</h2>
-    <h2>Servicios</h2>
-    <h2>About</h2>
-<ul>
-    <li><b>Lorem ipsum</b></li>
-    <li><b>Lorem ipsum</b></li>
-    <li><b><a href="#ultimo">Progetti</b></li></a>
-</ul>
-    <img src="/CEI/PEC 04/CSS/Home-background.jpg" alt="">
-    
-    
-<!-- LINK
-Posso avere links interni, all'interno del mio sito web, o link, cioè che vanno all'esterno della mia pagina web.
-Esistono anche link interni di pagina, quindi links che ci portano in zone diverse della stessa pagina.
-Lo posso usare ad esempio come bottoni scroll to top o un indice.
-- href è dove ci porta
-- il "target" è come ti ci manda
-
--->
-
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, quas ipsa, debitis facilis rem autem dolorem at quod aut ea aliquid officiis, sint facere. Sit fugiat odio dignissimos velit magni!</p>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, quas ipsa, debitis facilis rem autem dolorem at quod aut ea aliquid officiis, sint facere. Sit fugiat odio dignissimos velit magni!</p>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, quas ipsa, debitis facilis rem autem dolorem at quod aut ea aliquid officiis, sint facere. Sit fugiat odio dignissimos velit magni!</p>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, quas ipsa, debitis facilis rem autem dolorem at quod aut ea aliquid officiis, sint facere. Sit fugiat odio dignissimos velit magni!</p>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, quas ipsa, debitis facilis rem autem dolorem at quod aut ea aliquid officiis, sint facere. Sit fugiat odio dignissimos velit magni!</p>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, quas ipsa, debitis facilis rem autem dolorem at quod aut ea aliquid officiis, sint facere. Sit fugiat odio dignissimos velit magni!</p>  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, quas ipsa, debitis facilis rem autem dolorem at quod aut ea aliquid officiis, sint facere. Sit fugiat odio dignissimos velit magni!</p>     
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, quas ipsa, debitis facilis rem autem dolorem at quod aut ea aliquid officiis, sint facere. Sit fugiat odio dignissimos velit magni!</p>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, quas ipsa, debitis facilis rem autem dolorem at quod aut ea aliquid officiis, sint facere. Sit fugiat odio dignissimos velit magni!</p>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, quas ipsa, debitis facilis rem autem dolorem at quod aut ea aliquid officiis, sint facere. Sit fugiat odio dignissimos velit magni!</p>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, quas ipsa, debitis facilis rem autem dolorem at quod aut ea aliquid officiis, sint facere. Sit fugiat odio dignissimos velit magni!</p>
-    <p id="ultimo">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate, quas ipsa, debitis facilis rem autem dolorem at quod aut ea aliquid officiis, sint facere. Sit fugiat odio dignissimos velit magni!</p>
-
-    <h2> Scarica la locandina </h2>
-    <a href="/CEI/PEC 04/Documents/Locandina-arte-moderna.pdf" download="">Arte moderna</a>
-<a href=""></a>
-    <h2>Contatti</h2>
-    <a href="mailto:alessandro.niro@outlook.it">Invia una mail</a>
-
-
-    <span>
-
-    </span>
-
-
-    <div></div>
-    <!--I DIVS sono i contenitori in cui trovo il contenuto del sito. Di per sé non dicono niente, sono scatole neutre. Pensali come gli autolayouts di figma in cui stanno diversi elementi. Mi servono perché in CSS poi dispongo gli elementi in verticale, o in orizzontale... -->
-
-- class
-- id
-<!-- ID e CLASS li uso per dare un nome proprio irripetibile e riutilizzabile -->
-    
-    <header>
+    <header class="header">
+        <h1 class="logo">Nexo</h1>
         <nav>
-
+            <ul class="header__menu">
+                <li><a href="About.html">About</a></li>
+                <li><a href="#Servicios">Servicios</a></li>
+                <li><a href="Contacto.html">Contacto<a></li>
+                <li><a href="Proyectos.html">Proyectos</a></li>    
+                </li>
+            </ul>
         </nav>
-    </header>
+</header>
 
-    <!--Per evitare che sia tutto DIV, questi sono i tag che li sostituiscono in caso io voglio creare Header (da non confondere con l' "head", che dà informazioni al browser) e Menù di navigazione (nav).  -->
+<!-- Prima sezione -->
 
-    <main>
-
-    </main>
-
-    <!--Sempre per lo stesso motivo, abbiamo main che contiene la parte principale del mio sito, ad es le foto e gli articoli -->
-
-    <footer>
-
-    </footer>
-
-    <!-- E per finire il footer, la parte conclusiva in basso del mio sito. Di nuovo: si tratta di "div" a cui hanno semplicemente cambiato il nome per questioni di leggibilità -->
-
-    <section>
-
+<main>
+    <section class="hero">
+        <div class="hero__testo>
+            <h2 class="Nexo"> Hola, somos Nexo</h2>
+            <h2>Ayudamos a ONG y grupos juveniles a convertir ideas en proyectos europeos concretos y financiables, y diseñamos interfaces para la educación.</h2>
+            
+            <h3>Con quien trabajamos</h3>
+            <ul class="lista-clientes">
+                <li>Educaciòn</li>
+                <li>Academias de idiomas</li>
+                <li>ONG y asociaciones</li>
+                <li>Proyectos europeos</li>
+                <li>Startups</li>
+            </ul>
+            <button type="button">Màs sobre nosotros →
+            </button>
+        </div>
+        <div>
+            <img src="Media/Hero_img.jpg">
+        </div>
     </section>
 
-    <!-- Section è una parte del mio sito con un tema preciso, che attribuisco con il titolo.In pratica <section> dice al browser: "questa è una parte del sito con un tema preciso". Di solito ha un suo titolo (<h2>, <h3>…). è buona pratica tenere il titolo perché mi influisce in relazione al SEO. é diverso da <div> perquè <div> non dice niente. È una scatola neutra che usi solo per raggruppare elementi e dare loro uno stile con il CSS. -->
+    <section>
+        <div class="barra-info">
+            <p>Diseño UX/UI · Proyectos europeos</p>
+        </div>
+    </section>
 
-    <article>
-
-    </article>
-    <!-- è un contenuto completo e indipendente, che avrebbe senso anche pubblicato da solo. Pensalo come la notizia in un giornale. La pagina con titolo, immagini, testo... sta in piedi da sola. Dentro può avere header, section, nav, footer, titoli, testi, immagini...-->    
-
-    <!-- sono sezioni esterne, a margine (side). Spesso usato nei blogs per le sezioni a lato tipo "ti potrebbe interessare anche..."-->
-    <aside>
-
-    </aside>
+<!-- Sezione servizi -->
     
-    <!-- ESEMPIO -->
-        <header></header>
-            <nav>
-            <ul>
-                    <li>
+    <section>
+        <h2 id="Servicios">
+        Diseñamos interfaces claras para escuelas, asociaciones y equipos educativos, para que aprender y organizarse cueste menos esfuerzo.
+        </h2>
+        <img src="../PEC 04/Media/Product-1.png">
+    </section>
 
-                    </li>
-                </ul>
-            </nav>
-        <main>
-            <section>
-                <article>
-                    
-                </article>
-            </section>
-        </main>
+<!-- Sezione contatto -->
 
+    <section class="contacto">
+        <div>
+            <h2>¿Tienes un proyecto en mente? Cuéntanoslo y lo hablamos con un café, aunque sea virtual.</h2>
+            </div>
+            <img src="/CEI/PEC 04/Media/Contact.png">
+    </section>
 
+</main>
 
+<footer>
+
+  <div class="footer__colonne">
+
+    <div class="footer__ubicacion">
+      <h2>Dónde estamos</h2>
+      <address>
+        Valencia, España<br>
+        Modena, Italia
+      </address>
+
+      <h2>Redes</h2>
+      <ul>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Behance</a></li>
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__newsletter">
+      <h2>Newsletter</h2>
+      <p>Una vez al mes: lo que aprendemos sobre diseño, código y educación.</p>
+        <form>
+            <label for="email-news">Email</label>
+            <input type="email" placeholder="EMAIL">
+            <button type="submit">Suscribirme → </button>
+        </form>
+     </div>
+
+  </div>
+
+  <div>
+    <p class="siguenos">Sigue nuestro trabajo <a>@nexoestudio</a></p>
+  </div>
+
+  <div>
+    <p>© 2026 Nexo Estudio · <a href="#">Privacidad</a> · <a href="#">Aviso legal</a></p>
+    <a href="#">Créditos</a>
+  </div>
+
+</footer>
+</footer>
 </body>
 </html>
