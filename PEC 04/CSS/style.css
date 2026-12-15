@@ -161,25 +161,43 @@ button {
     max-width: 573px;
 }
 
-/* Contactos */
-.contacto {
+/* Proyectos */
+
+.proyectos {
+    display: flex;
+    flex-direction: column;
+    gap: 72px;
+    padding: 120px;
+}
+
+.proyectos__head {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    gap: 80px;
-    padding: 80px var(--margine-pagina);
+    align-items: flex-end;
+    gap: 40px;
 }
 
-.contacto h2 {
-    max-width: 640px;
-    font-size: var(--testo-grande);
-    font-weight: 500;
-    line-height: 1.15;
+.proyectos__titolo {
+    font-size: 96px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+.proyectos__lista {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
-.contacto img {
-    width: 370px;
-    max-width: 100%;
+.card img {
+    width: 100%;
+    border-radius: 16px;
+    margin-bottom: 8px;
 }
 
 
