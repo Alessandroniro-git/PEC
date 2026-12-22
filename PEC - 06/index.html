@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<!--
+    DECLARACIÓN DE USO DE IA
+    Diseño (Figma), textos, estructura y código de partida: autoría propia.
+    Revisión del código e integración con el diseño final del Figma: hecha con IA (Claude).
+    Cada intervención lleva un código IA-nn y un tipo:
+      [GENERADO]  código nuevo escrito por la IA
+      [CORREGIDO] error del código original arreglado por la IA
+      [MEJORADO]  código original que funcionaba y la IA ha ajustado al diseño final
+    Lo que no lleva marca es código original.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- IA-02 [MEJORADO] Tipografía del Figma: Familjen Grotesk en lugar de Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- IA-01 [MEJORADO] Título sin comillas ni guiones bajos, y descripción para buscadores -->
+    <title>Nexo Estudio · Diseño UX/UI y proyectos europeos</title>
+    <meta name="description" content="Nexo ayuda a ONG y grupos juveniles a crear proyectos europeos y diseña interfaces para la educación.">
+</head>
+
+<body>
+    <header class="header">
+        <!-- IA-03 [CORREGIDO] El logo era un h1: ahora es un enlace y el único h1 de la página es el titular -->
+        <a href="index.html" class="logo">Nexo</a>
+        <!-- IA-06 [GENERADO] Menú del Figma: añadido «Nosotros», nuevo orden y aria-label -->
+        <nav aria-label="Principal">
+            <ul class="header__menu">
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="Proyectos.html">Proyectos</a></li>
+                <!-- IA-04 [CORREGIDO] Ruta relativa: antes "../PEC 04/Servicios.html" -->
+                <li><a href="Servicios.html">Servicios</a></li>
+                <!-- IA-05 [CORREGIDO] El enlace se cerraba con <a> en lugar de </a> -->
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <!-- IA-06 [GENERADO] Botón «Hablemos» del Figma -->
+        <a href="#contacto" class="boton boton--arancio">Hablemos</a>
+</header>
+
+<!-- Prima sezione -->
+
+<main>
+    <section class="hero" id="nosotros">
+        <!-- IA-05 [CORREGIDO] Faltaban las comillas de cierre en class="hero__testo" -->
+        <div class="hero__testo">
+            <!-- IA-07 [CORREGIDO] El h1 estaba vacío: texto del Figma -->
+            <h1 class="Nexo">Hola, somos Nexo.</h1>
+            <h2>Ayudamos a ONG y grupos juveniles a convertir ideas en proyectos europeos concretos y financiables, y diseñamos interfaces para la educación.</h2>
+            <!-- IA-10 [MEJORADO] «Con quién trabajamos» pasa a su propia sección, más abajo, como en el Figma -->
+            <!-- IA-08 [CORREGIDO] Màs → Más · IA-24 [MEJORADO] sin flecha, como en el Figma -->
+            <button type="button" class="boton--nero">Más sobre nosotros</button>
+        </div>
+        <div>
+            <!-- IA-09 [GENERADO] Texto alternativo · IA-10 [MEJORADO] símbolo del diseño final -->
+            <img src="Media/Simbolo-nodo.png" alt="Símbolo de Nexo: círculos negros que crecen y se funden, y un círculo naranja que se une a ellos" width="620" height="620">
+        </div>
+    </section>
+
+    <!-- IA-10 [MEJORADO] La barra de información del original se convierte en la sección
+         «Con quién trabajamos» del Figma. El texto original queda como comentario:
+        <div class="barra-info">
+            <p>Diseño UX/UI · Proyectos europeos</p>
+        </div>
+    -->
+    <section class="barra-info clientes">
+        <div class="clientes__testo">
+            <h2>Con quién trabajamos</h2>
+            <p>Ayudamos a ONG y grupos juveniles a convertir ideas en proyectos europeos concretos y financiables, y diseñamos interfaces para la educación.</p>
+        </div>
+        <!-- IA-08 [CORREGIDO] Educaciòn → Educación. Orden de la lista como en el Figma -->
+        <ul class="lista-clientes">
+            <li>Educación</li>
+            <li>ONG y asociaciones</li>
+            <li>Academias de idiomas</li>
+            <li>Proyectos europeos</li>
+            <li>Startups</li>
+        </ul>
+    </section>
+
+<!-- Sezione servizi -->
+
+    <!-- IA-11 [CORREGIDO] Faltaba la clase servicios, que el CSS ya definía -->
+    <section class="servicios">
+        <h2 id="Servicios">
+        Diseñamos interfaces claras para escuelas, asociaciones y equipos educativos, para que aprender y organizarse cueste menos esfuerzo.
+        </h2>
+        <!-- IA-04 [CORREGIDO] Ruta relativa: antes "../PEC 04/Media/Product-1.png" · IA-09 [GENERADO] alt -->
+        <img src="Media/Product-1.png" alt="Tres pantallas de una aplicación educativa: bienvenida, cuestionarios y clasificación" width="474" height="356">
+    </section>
+
+<!-- Sezione contatto -->
+
+    <!-- IA-11 [CORREGIDO] Clases contacto y contacto__testo: esta sección no tenía CSS -->
+    <section id="contacto" class="contacto">
+        <div class="contacto__testo">
+            <h2>¿Tienes un proyecto en mente? Cuéntanoslo y lo hablamos con un café, aunque sea virtual.</h2>
+            <!-- IA-12 [GENERADO] Párrafo y botón «Escríbenos» del Figma -->
+            <p>Te respondemos en 48 horas con algunas preguntas para entender qué necesitas.</p>
+            <a href="#" class="boton boton--arancio">Escríbenos</a>
+        </div>
+            <!-- IA-05 [CORREGIDO] Había un </div> mal colocado · IA-04 [CORREGIDO] Ruta relativa: antes "/CEI/PEC 04/Media/Contact.png" · IA-09 [GENERADO] alt -->
+            <img src="Media/Contact.png" alt="Dos bocadillos de conversación, uno verde y otro naranja" width="330" height="295">
+    </section>
+
+</main>
+
+<footer>
+
+  <div class="footer__colonne">
+
+    <div class="footer__ubicacion">
+      <h2>Dónde estamos</h2>
+      <address>
+        Valencia, España<br>
+        Modena, Italia
+      </address>
+
+      <h2>Redes</h2>
+      <ul>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Behance</a></li>
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__newsletter">
+      <h2>Newsletter</h2>
+      <p>Una vez al mes: lo que aprendemos sobre diseño, código y educación.</p>
+        <form>
+            <!-- IA-13 [CORREGIDO] El label apuntaba a un id inexistente: añadidos id, name, required y autocomplete; placeholder del Figma -->
+            <label for="email-news">Email</label>
+            <input type="email" id="email-news" name="email" placeholder="Tu email" autocomplete="email" required>
+            <!-- IA-24 [MEJORADO] Sin flecha, como en el Figma -->
+            <button type="submit">Suscribirme</button>
+        </form>
+     </div>
+
+  </div>
+
+  <div>
+    <!-- IA-14 [CORREGIDO] El enlace no tenía href; salto de línea como en el Figma -->
+    <p class="siguenos">Sigue nuestro trabajo<br><a href="#">@nexoestudio</a></p>
+  </div>
+
+  <div>
+    <p>© 2026 Nexo Estudio · <a href="#">Privacidad</a> · <a href="#">Aviso legal</a></p>
+    <a href="#">Créditos</a>
+  </div>
+
+<!-- IA-05 [CORREGIDO] Había un </footer> duplicado -->
+</footer>
+</body>
+</html>

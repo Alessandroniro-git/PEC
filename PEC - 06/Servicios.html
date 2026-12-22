@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<!--
+    DECLARACIÓN DE USO DE IA
+    Diseño (Figma), textos, estructura y código de partida: autoría propia.
+    Revisión del código e integración con el diseño final del Figma: hecha con IA (Claude).
+    Cada intervención lleva un código IA-nn y un tipo: [GENERADO], [CORREGIDO] o [MEJORADO].
+    Lo que no lleva marca es código original.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- IA-02 [MEJORADO] Tipografía del Figma: Familjen Grotesk en lugar de Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- IA-01 [MEJORADO] Título más legible y descripción para buscadores -->
+    <title>Servicios · Nexo Estudio</title>
+    <meta name="description" content="Servicios de Nexo Estudio: diseño UX/UI, front-end, talleres y proyectos europeos.">
+</head>
+
+<body>
+    <!-- IA-06 [GENERADO] Variante clara de la cabecera, como en el Figma -->
+    <header class="header header--chiaro">
+        <!-- IA-03 [CORREGIDO] El logo era un h1: ahora es un enlace -->
+        <a href="index.html" class="logo">Nexo</a>
+        <!-- IA-06 [GENERADO] Menú del Figma: «Nosotros», nuevo orden y página actual marcada -->
+        <nav aria-label="Principal">
+            <ul class="header__menu">
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="Proyectos.html">Proyectos</a></li>
+                <!-- IA-04 [CORREGIDO] Ruta relativa: antes "../PEC 04/Servicios.html" -->
+                <li><a href="Servicios.html" aria-current="page">Servicios</a></li>
+                <!-- IA-05 [CORREGIDO] </a> mal cerrado. El contacto está en la Home -->
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <!-- IA-06 [GENERADO] Botón «Hablemos» del Figma -->
+        <a href="index.html#contacto" class="boton boton--arancio">Hablemos</a>
+    </header>
+
+<!-- Sezione servizi -->
+
+<main>
+    <section class="indice-servicios">
+
+        <div class="indice-servicios__cabecera">
+            <!-- IA-03 [CORREGIDO] h2 → h1: es el título de la página · texto con mayúscula, como en el Figma -->
+            <h1 class="indice-servicios__titulo">Servicios</h1>
+            <div class="indice-servicios__intro">
+                <!-- IA-18 [GENERADO] Texto pensado para asociaciones, redactado por la IA y usado en el Figma.
+                     Texto original: «Diseño y código para quien enseña, educa o trabaja con jóvenes.»
+                     El botón «Ver todos los servicios» no aparece en el diseño final: se ha quitado -->
+                <p>Acompañamos a tu asociación de la idea a la financiación: propuesta europea, talleres y una web que la cuente.</p>
+            </div>
+        </div>
+
+        <!-- IA-19 [MEJORADO] Los números se muestran como círculos de color (ver CSS) y las
+             descripciones usan comas, como en el Figma. aria-hidden: el lector de pantalla
+             no lee los números ni las flechas, que son decorativos -->
+        <ul class="indice-servicios__lista">
+
+            <li class="fila-servicio">
+                <span class="fila-servicio__numero" aria-hidden="true">[1]</span>
+                <h3>Diseño UX/UI</h3>
+                <p>Investigación con usuarios, wireframes, prototipos y design systems</p>
+                <span class="fila-servicio__freccia" aria-hidden="true">→</span>
+            </li>
+
+            <li class="fila-servicio">
+                <span class="fila-servicio__numero" aria-hidden="true">[2]</span>
+                <h3>Front-end</h3>
+                <p>HTML y CSS, páginas responsive, accesibilidad y PWA</p>
+                <span class="fila-servicio__freccia" aria-hidden="true">→</span>
+            </li>
+
+            <li class="fila-servicio">
+                <span class="fila-servicio__numero" aria-hidden="true">[3]</span>
+                <h3>Talleres</h3>
+                <p>Educación no formal, co-diseño y facilitación de grupos</p>
+                <span class="fila-servicio__freccia" aria-hidden="true">→</span>
+            </li>
+
+            <li class="fila-servicio">
+                <span class="fila-servicio__numero" aria-hidden="true">[4]</span>
+                <h3>Proyectos UE</h3>
+                <p>Redacción de propuestas, búsqueda de socios, presupuesto e informes financieros</p>
+                <span class="fila-servicio__freccia" aria-hidden="true">→</span>
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- IA-17 [GENERADO] Banda de llamada a la acción del Figma -->
+    <section class="banda-cta">
+        <p>¿No sabes qué servicio necesitas? Lo vemos juntos.</p>
+        <a href="index.html#contacto" class="boton boton--nero">Hablemos</a>
+    </section>
+</main>
+
+<footer>
+
+  <div class="footer__colonne">
+
+    <div class="footer__ubicacion">
+      <h2>Dónde estamos</h2>
+      <address>
+        Valencia, España<br>
+        Modena, Italia
+      </address>
+
+      <h2>Redes</h2>
+      <ul>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Behance</a></li>
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__newsletter">
+      <h2>Newsletter</h2>
+      <p>Una vez al mes: lo que aprendemos sobre diseño, código y educación.</p>
+        <form>
+            <label for="email-news">Email</label>
+            <!-- IA-13 [CORREGIDO] Añadidos name, required y autocomplete; placeholder del Figma -->
+            <input type="email" id="email-news" name="email" placeholder="Tu email" autocomplete="email" required>
+            <!-- IA-24 [MEJORADO] Sin flecha, como en el Figma -->
+            <button type="submit">Suscribirme</button>
+        </form>
+     </div>
+
+  </div>
+
+  <div>
+    <!-- IA-14 [MEJORADO] Salto de línea como en el Figma -->
+    <p class="siguenos">Sigue nuestro trabajo<br><a href="#">@nexoestudio</a></p>
+  </div>
+
+  <div>
+    <p>© 2026 Nexo Estudio · <a href="#">Privacidad</a> · <a href="#">Aviso legal</a></p>
+    <a href="#">Créditos</a>
+  </div>
+
+</footer>
+</body>
+</html>
